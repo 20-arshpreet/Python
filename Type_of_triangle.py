@@ -1,0 +1,7 @@
+a,b,c=map(float,input("Enter the lengths of the three sides of the triangle: ").split())
+if a==b==c:
+    print("The triangle is equilateral.")
+elif a==b or b==c or c==a:
+    print("The triangle is isosceles.")
+else:
+    print("The triangle is scalene.")
